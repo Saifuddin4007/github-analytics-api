@@ -2,7 +2,7 @@
 
 A REST API that analyzes GitHub users — fetches their profile and repositories, computes a popularity score, and stores everything in MySQL.
 
-> **Live URL:** `https://your-app.onrender.com`
+> **Live URL:** `github-analytics-api-production.up.railway.app`
 
 ---
 
